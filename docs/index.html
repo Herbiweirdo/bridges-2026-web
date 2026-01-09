@@ -8,25 +8,34 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container">
-      <h1>Bridges 2026</h1>
-      <p class="tagline">A simple GitHub Pages site for the bridges-2026-web repository</p>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Bridges 2026 logo" class="logo" />
+        <span>Bridges 2026</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="contributors.html">Contributors</a>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <section id="about">
-      <h2>About</h2>
-      <p>This is a small, static site intended to be served with GitHub Pages from the <code>docs/</code> folder of the repository <strong>Herbiweirdo/bridges-2026-web</strong>.</p>
+    <section class="hero">
+      <img src="assets/hero.svg" alt="Decorative bridge illustration" class="hero-img" />
+      <div class="hero-text">
+        <h1>Welcome to Bridges 2026</h1>
+        <p class="lead">A simple GitHub Pages site for the bridges-2026-web repository — now with navigation, pages, images, and a README index.</p>
+      </div>
     </section>
 
-    <section id="links">
-      <h2>Links</h2>
-      <ul>
-        <li><a href="https://github.com/Herbiweirdo/bridges-2026-web" target="_blank" rel="noopener">Repository on GitHub</a></li>
-        <li><a href="https://github.com/Herbiweirdo/bridges-2026-web/issues" target="_blank" rel="noopener">Issues</a></li>
-      </ul>
+    <section id="about">
+      <h2>About</h2>
+      <p>This static site is served from the <code>docs/</code> folder of the repository <strong>Herbiweirdo/bridges-2026-web</strong>. Use the navigation above to explore the schedule and contributors pages.</p>
     </section>
+
   </main>
 
   <footer class="site-footer">

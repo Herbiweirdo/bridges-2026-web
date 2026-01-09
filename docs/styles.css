@@ -1,4 +1,4 @@
-/* Simple styles for Bridges 2026 site */
+/* Simple styles for Bridges 2026 site with navigation + pages */
 :root{
   --bg:#f7f9fc;
   --card:#ffffff;
@@ -7,12 +7,28 @@
 }
 *{box-sizing:border-box}
 body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:var(--text); background:var(--bg);} 
-.container{max-width:840px;margin:0 auto;padding:24px}
-.site-header{background:linear-gradient(90deg,var(--accent) 0%, #4b9bff 100%); color:white;padding:32px 0;margin-bottom:24px}
-.site-header h1{margin:0;font-size:1.6rem}
-.tagline{opacity:0.95;margin-top:6px}
+.container{max-width:900px;margin:0 auto;padding:24px}
+.site-header{background:linear-gradient(90deg,var(--accent) 0%, #4b9bff 100%); color:white;padding:12px 0;margin-bottom:24px}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;color:white;text-decoration:none}
+.brand .logo{height:40px;margin-right:12px}
+.brand span{font-weight:600;font-size:1.1rem}
+.site-nav a{color:rgba(255,255,255,0.95);margin-left:14px;text-decoration:none;padding:8px;border-radius:6px}
+.site-nav a:hover{background:rgba(255,255,255,0.06)}
 main{padding:0 16px}
+.hero{display:flex;gap:18px;align-items:center;background:var(--card);border-radius:8px;padding:18px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.hero-img{width:160px;max-width:30%}
+.hero-text .lead{color:#3b4752}
 section{background:var(--card);border-radius:8px;padding:18px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
 section h2{margin-top:0}
 a{color:var(--accent);text-decoration:none}
+.schedule-list{list-style:none;padding:0;margin:0}
+.schedule-list li{padding:8px 0;border-bottom:1px solid #f0f3f6}
 .site-footer{padding:18px 0;text-align:center;color:#586069}
+
+@media (max-width:720px){
+  .header-inner{flex-direction:column;align-items:flex-start}
+  .site-nav{margin-top:8px}
+  .hero{flex-direction:column}
+  .hero-img{max-width:100%}
+}

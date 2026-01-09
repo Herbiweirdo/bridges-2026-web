@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" width="120" height="40">
+  <rect rx="6" width="120" height="40" fill="#0b5cff" />
+  <path d="M12 28 L24 12 L36 28" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="26" font-family="Arial, sans-serif" font-size="12" fill="#fff">Bridges</text>
+</svg>
